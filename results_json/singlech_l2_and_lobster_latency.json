@@ -1,0 +1,288 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "part_a_single_ch_l2": {
+    "exact_S4_check": {
+      "frob_norm_sq_min": 17.999991439986612,
+      "frob_norm_sq_max": 17.99999849831267,
+      "frob_max_abs_grad_on_S4": 7.59650833211728e-10,
+      "logdet_mean_grad_norm_on_S4": 0.0027868753550969183
+    },
+    "runs": {
+      "l2_1ch_Frob": [
+        {
+          "seed": 0,
+          "mean_deg": 14.343134880065918,
+          "med_deg": 8.037089347839355,
+          "lt5": 24.099999999999998,
+          "lt10": 61.35,
+          "kappa_med": 13.48644190281271,
+          "kappa_p90": 86.38196665595699,
+          "frac_kappa_gt20": 37.8,
+          "train_s": 143.8
+        },
+        {
+          "seed": 1,
+          "mean_deg": 14.74802303314209,
+          "med_deg": 7.732460021972656,
+          "lt5": 27.3,
+          "lt10": 63.449999999999996,
+          "kappa_med": 11.887077122456052,
+          "kappa_p90": 81.91462011098885,
+          "frac_kappa_gt20": 34.65,
+          "train_s": 152.6
+        },
+        {
+          "seed": 2,
+          "mean_deg": 14.23337459564209,
+          "med_deg": 7.805416584014893,
+          "lt5": 25.35,
+          "lt10": 63.349999999999994,
+          "kappa_med": 12.869242684161698,
+          "kappa_p90": 88.70244358738766,
+          "frac_kappa_gt20": 35.699999999999996,
+          "train_s": 155.8
+        },
+        {
+          "seed": 3,
+          "mean_deg": 15.500093460083008,
+          "med_deg": 8.159759521484375,
+          "lt5": 25.2,
+          "lt10": 60.4,
+          "kappa_med": 12.670076627005775,
+          "kappa_p90": 81.8710661182217,
+          "frac_kappa_gt20": 35.75,
+          "train_s": 157.7
+        },
+        {
+          "seed": 4,
+          "mean_deg": 14.977644920349121,
+          "med_deg": 7.890460014343262,
+          "lt5": 26.5,
+          "lt10": 62.64999999999999,
+          "kappa_med": 11.849222483365011,
+          "kappa_p90": 77.6256953858843,
+          "frac_kappa_gt20": 33.800000000000004,
+          "train_s": 158.1
+        }
+      ],
+      "l2_1ch_LogDet": [
+        {
+          "seed": 0,
+          "mean_deg": 15.20931625366211,
+          "med_deg": 8.548746109008789,
+          "lt5": 22.55,
+          "lt10": 57.85,
+          "kappa_med": 8.517897465391208,
+          "kappa_p90": 41.33158147057318,
+          "frac_kappa_gt20": 20.849999999999998,
+          "train_s": 159.4
+        },
+        {
+          "seed": 1,
+          "mean_deg": 16.22846221923828,
+          "med_deg": 8.7239990234375,
+          "lt5": 23.150000000000002,
+          "lt10": 57.75,
+          "kappa_med": 8.442811684909305,
+          "kappa_p90": 42.69389462068379,
+          "frac_kappa_gt20": 21.55,
+          "train_s": 159.2
+        },
+        {
+          "seed": 2,
+          "mean_deg": 14.979253768920898,
+          "med_deg": 8.562816619873047,
+          "lt5": 21.85,
+          "lt10": 58.599999999999994,
+          "kappa_med": 8.878628872771035,
+          "kappa_p90": 45.654072016506085,
+          "frac_kappa_gt20": 22.1,
+          "train_s": 160.5
+        },
+        {
+          "seed": 3,
+          "mean_deg": 15.80146312713623,
+          "med_deg": 8.56302261352539,
+          "lt5": 23.5,
+          "lt10": 57.9,
+          "kappa_med": 9.208960714307874,
+          "kappa_p90": 46.72342873386793,
+          "frac_kappa_gt20": 21.75,
+          "train_s": 162.0
+        },
+        {
+          "seed": 4,
+          "mean_deg": 15.186169624328613,
+          "med_deg": 8.312715530395508,
+          "lt5": 24.25,
+          "lt10": 60.35,
+          "kappa_med": 8.723592439679226,
+          "kappa_p90": 45.365551263516146,
+          "frac_kappa_gt20": 22.1,
+          "train_s": 161.3
+        }
+      ]
+    },
+    "summary": {
+      "mean_deg": {
+        "frob_mean": 14.760454177856445,
+        "frob_sd": 0.5114589187050345,
+        "logdet_mean": 15.480932998657227,
+        "logdet_sd": 0.5181415471281603,
+        "t_stat": 3.163825841312262,
+        "p_val": 0.03405880186348096
+      },
+      "med_deg": {
+        "frob_mean": 7.925037097930908,
+        "frob_sd": 0.17337884463793968,
+        "logdet_mean": 8.542259979248048,
+        "logdet_sd": 0.14715252845016394,
+        "t_stat": 5.469463214669521,
+        "p_val": 0.005436203550833497
+      },
+      "lt5": {
+        "frob_mean": 25.689999999999998,
+        "frob_sd": 1.2381437719425004,
+        "logdet_mean": 23.060000000000002,
+        "logdet_sd": 0.9140568910084311,
+        "t_stat": -5.136659965928181,
+        "p_val": 0.006807011558715827
+      },
+      "kappa_med": {
+        "frob_mean": 12.55241216396025,
+        "frob_sd": 0.6935027941192328,
+        "logdet_mean": 8.75437823541173,
+        "logdet_sd": 0.3066056450083396,
+        "t_stat": -11.726643171423461,
+        "p_val": 0.0003024752657479394
+      },
+      "kappa_p90": {
+        "frob_mean": 83.29915837168791,
+        "frob_sd": 4.325614810948582,
+        "logdet_mean": 44.35370562102943,
+        "logdet_sd": 2.2482537076509286,
+        "t_stat": -16.36300941580431,
+        "p_val": 8.165103216878168e-05
+      },
+      "frac_kappa_gt20": {
+        "frob_mean": 35.54,
+        "frob_sd": 1.4997499791631914,
+        "logdet_mean": 21.669999999999998,
+        "logdet_sd": 0.5155094567512816,
+        "t_stat": -16.081226974420304,
+        "p_val": 8.7450215274523e-05
+      }
+    }
+  },
+  "part_b_lobster_latency_3090": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "BS_1": {
+      "kabsch_l1": {
+        "batch_ms": 17.766,
+        "ms_per_pair": 17.7664,
+        "pairs_per_sec": 56.3
+      },
+      "mogn_direct": {
+        "batch_ms": 36.723,
+        "ms_per_pair": 36.7232,
+        "pairs_per_sec": 27.2
+      },
+      "mogn_o24_pure": {
+        "batch_ms": 368.272,
+        "ms_per_pair": 368.2717,
+        "pairs_per_sec": 2.7
+      },
+      "mogn_o24_rescore": {
+        "batch_ms": 371.653,
+        "ms_per_pair": 371.6533,
+        "pairs_per_sec": 2.7
+      },
+      "mogn_o24_se3_refined": {
+        "batch_ms": 469.602,
+        "ms_per_pair": 469.6022,
+        "pairs_per_sec": 2.1
+      }
+    },
+    "BS_32": {
+      "kabsch_l1": {
+        "batch_ms": 37.574,
+        "ms_per_pair": 1.1742,
+        "pairs_per_sec": 851.7
+      },
+      "mogn_direct": {
+        "batch_ms": 55.83,
+        "ms_per_pair": 1.7447,
+        "pairs_per_sec": 573.2
+      },
+      "mogn_o24_pure": {
+        "batch_ms": 369.362,
+        "ms_per_pair": 11.5426,
+        "pairs_per_sec": 86.6
+      },
+      "mogn_o24_rescore": {
+        "batch_ms": 372.511,
+        "ms_per_pair": 11.641,
+        "pairs_per_sec": 85.9
+      },
+      "mogn_o24_se3_refined": {
+        "batch_ms": 465.153,
+        "ms_per_pair": 14.536,
+        "pairs_per_sec": 68.8
+      }
+    },
+    "BS_64": {
+      "kabsch_l1": {
+        "batch_ms": 64.315,
+        "ms_per_pair": 1.0049,
+        "pairs_per_sec": 995.1
+      },
+      "mogn_direct": {
+        "batch_ms": 82.143,
+        "ms_per_pair": 1.2835,
+        "pairs_per_sec": 779.1
+      },
+      "mogn_o24_pure": {
+        "batch_ms": 395.226,
+        "ms_per_pair": 6.1754,
+        "pairs_per_sec": 161.9
+      },
+      "mogn_o24_rescore": {
+        "batch_ms": 400.787,
+        "ms_per_pair": 6.2623,
+        "pairs_per_sec": 159.7
+      },
+      "mogn_o24_se3_refined": {
+        "batch_ms": 493.381,
+        "ms_per_pair": 7.7091,
+        "pairs_per_sec": 129.7
+      }
+    },
+    "BS_128": {
+      "kabsch_l1": {
+        "batch_ms": 119.779,
+        "ms_per_pair": 0.9358,
+        "pairs_per_sec": 1068.6
+      },
+      "mogn_direct": {
+        "batch_ms": 137.022,
+        "ms_per_pair": 1.0705,
+        "pairs_per_sec": 934.2
+      },
+      "mogn_o24_pure": {
+        "batch_ms": 476.596,
+        "ms_per_pair": 3.7234,
+        "pairs_per_sec": 268.6
+      },
+      "mogn_o24_rescore": {
+        "batch_ms": 481.855,
+        "ms_per_pair": 3.7645,
+        "pairs_per_sec": 265.6
+      },
+      "mogn_o24_se3_refined": {
+        "batch_ms": 577.034,
+        "ms_per_pair": 4.5081,
+        "pairs_per_sec": 221.8
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "split_stats": {
+    "n_train_clusters": 481,
+    "n_val_clusters": 55,
+    "n_test_clusters": 135,
+    "n_train_pfams": 233,
+    "n_val_pfams": 35,
+    "n_test_pfams": 76,
+    "pfam_overlap_train_test": 0,
+    "uniprot_overlap_train_test": 0
+  },
+  "unique_smiles": {
+    "train": 2011,
+    "val": 344,
+    "test": 794
+  },
+  "smiles_overlap_train_test": 0,
+  "smiles_overlap_val_test": 0,
+  "dropped_for_dedup": {
+    "train_in_test": 108,
+    "train_in_val": 39,
+    "val_in_test": 15
+  },
+  "total_cross_scaffold_pairs_lt07": {
+    "train": 15574,
+    "val": 10592,
+    "test": 7926
+  },
+  "active_ensembles_with_pairs": {
+    "train": 405,
+    "val": 49,
+    "test": 132
+  },
+  "val_pairs_sampled": 600,
+  "test_pairs_sampled": 2000,
+  "test_stratification": {
+    "all_lt07": 2000,
+    "mod_lt04": 1617,
+    "hard_lt03": 1419
+  },
+  "test_crystal_centroid_offset_A": {
+    "mean": 1.7415443599959834,
+    "median": 1.3925119638442993,
+    "p90": 3.551455926895143
+  },
+  "etkdg_stress_test": {
+    "unique_test_queries": 672,
+    "etkdg_success": 672,
+    "etkdg_vs_crystal_rmsd_mean_A": 1.4311439668914925,
+    "etkdg_vs_crystal_rmsd_med_A": 1.4077724814414978
+  },
+  "elapsed_s": 12.2
+}

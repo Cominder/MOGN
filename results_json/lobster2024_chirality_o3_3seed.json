@@ -1,0 +1,53 @@
+{
+  "n_chiral_test_drugs": 253,
+  "n_chiral_cross_scaffold_pairs": 769,
+  "per_seed": [
+    {
+      "seed": 42,
+      "self_enantiomer_auroc": 0.999,
+      "o3_dual_branch_overall_acc_pct": 99.8,
+      "o3_proper_acc_pct": 99.6,
+      "o3_mirror_acc_pct": 100.0,
+      "self_proper_rot_med_deg": 2.43,
+      "self_mirror_so3_rot_med_deg": 178.67,
+      "self_mirror_o3_recovered_rot_med_deg": 2.55,
+      "cross_scaffold_true_enantiomer_pref_pct": 71.91,
+      "cross_scaffold_enantiomer_auroc": 0.6329
+    },
+    {
+      "seed": 0,
+      "self_enantiomer_auroc": 0.9976,
+      "o3_dual_branch_overall_acc_pct": 100.0,
+      "o3_proper_acc_pct": 100.0,
+      "o3_mirror_acc_pct": 100.0,
+      "self_proper_rot_med_deg": 2.33,
+      "self_mirror_so3_rot_med_deg": 178.81,
+      "self_mirror_o3_recovered_rot_med_deg": 2.39,
+      "cross_scaffold_true_enantiomer_pref_pct": 72.95,
+      "cross_scaffold_enantiomer_auroc": 0.6193
+    },
+    {
+      "seed": 1,
+      "self_enantiomer_auroc": 0.9929,
+      "o3_dual_branch_overall_acc_pct": 100.0,
+      "o3_proper_acc_pct": 100.0,
+      "o3_mirror_acc_pct": 100.0,
+      "self_proper_rot_med_deg": 2.87,
+      "self_mirror_so3_rot_med_deg": 178.42,
+      "self_mirror_o3_recovered_rot_med_deg": 2.93,
+      "cross_scaffold_true_enantiomer_pref_pct": 73.21,
+      "cross_scaffold_enantiomer_auroc": 0.6413
+    }
+  ],
+  "summary_mean": {
+    "self_enantiomer_auroc": 0.9965,
+    "o3_dual_branch_overall_acc_pct": 99.9333,
+    "o3_proper_acc_pct": 99.8667,
+    "o3_mirror_acc_pct": 100.0,
+    "self_proper_rot_med_deg": 2.5433,
+    "self_mirror_so3_rot_med_deg": 178.6333,
+    "self_mirror_o3_recovered_rot_med_deg": 2.6233,
+    "cross_scaffold_true_enantiomer_pref_pct": 72.69,
+    "cross_scaffold_enantiomer_auroc": 0.6312
+  }
+}
